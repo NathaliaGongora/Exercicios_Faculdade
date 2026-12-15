@@ -17,7 +17,6 @@ Os exercícios registrados até agora utilizam **Swift**, linguagem de programa�
 | Módulo | Conteúdo |
 |---|---|
 | [Algoritmos](Algoritmos/README.md) | Fundamentos de lógica e exercícios em Swift |
-| [Módulo 2 — Comandos de decisão](Comandos-De-Decisao/README.md) | Condicionais em Swift: quatro exercícios enviados |
 
 **Andamento:** estudos em andamento. A presença de um módulo no índice não indica que todas as suas atividades foram concluídas.
 

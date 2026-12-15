@@ -10,6 +10,7 @@ Exercícios em Swift sobre estruturas condicionais e operadores lógicos. O mate
 | [02](Exercicio02_ClassificacaoIdade/README.md) | Classificação por idade | Material do HackaTruck |
 | [03](Exercicio03_SituacaoAcademica/README.md) | Situação acadêmica | Prática adicional enviada |
 | [04](Exercicio04_ProcessoSeletivo/README.md) | Processo seletivo | Prática adicional enviada |
+| [05](Exercicio05_AnaliseCredito/README.md) | Análise de crédito bancário | Prática adicional enviada |
 
 Conteúdo em andamento: outros exercícios poderão ser acrescentados conforme os estudos avançarem.
 
@@ -23,4 +24,4 @@ swift Exercicio01_ComparacaoPi/Exercicio01.swift
 
 Cada programa é independente. Também é possível copiar o código para o SwiftFiddle.
 
-[Voltar ao HackaTruck](../README.md)
+[Voltar a Algoritmos](../README.md)

@@ -15,8 +15,9 @@ Este módulo reúne os estudos iniciais de algoritmos do HackaTruck. Os exercíc
 | Conteúdo | Exercícios |
 |---|---|
 | [Conceitos iniciais](Conceitos-Iniciais/README.md) | 10 exercícios de cadastro, cálculos e verificações |
+| [Comandos de decisão](Comandos-De-Decisao/README.md) | 5 exercícios sobre condicionais em Swift |
 
-Os exercícios 01 a 07 correspondem aos arquivos enviados; os exercícios 08 a 10 são práticas complementares. Outros conteúdos do módulo serão acrescentados conforme o avanço nos estudos.
+Em conceitos iniciais, os exercícios 01 a 07 correspondem aos arquivos enviados; os exercícios 08 a 10 são práticas complementares. Outros conteúdos do módulo serão acrescentados conforme o avanço nos estudos.
 
 ## Como executar
 
