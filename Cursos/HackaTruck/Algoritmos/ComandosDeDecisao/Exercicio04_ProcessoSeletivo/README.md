@@ -16,6 +16,7 @@ notaTecnica	8.5
 notaEntrevista	7.0
 disponibilidade	true
 possuiExperiencia	false
+
 Parte 2 — Cálculos
 Calcule a média das duas avaliações, considerando os seguintes pesos:
 - Avaliação técnica: 60%
