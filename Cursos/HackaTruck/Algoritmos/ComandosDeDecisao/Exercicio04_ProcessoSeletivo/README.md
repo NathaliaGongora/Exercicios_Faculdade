@@ -6,6 +6,7 @@ Processo seletivo de uma empresa de tecnologia
 Imagine que uma empresa de tecnologia contratou você para desenvolver um sistema que avalie candidatos a uma vaga de estágio.
 
 O sistema precisa analisar idade, notas de avaliações, disponibilidade e experiência para determinar a situação do candidato.
+
 Parte 1 — Cadastro
 Crie as seguintes informações:
 Variável	Valor inicial
@@ -25,6 +26,7 @@ O candidato só pode continuar no processo se:
 - Tiver pelo menos 18 anos.
 - Tiver disponibilidade (true).
 - Obtiver média ponderada maior ou igual a 6.0.
+  
 Parte 4 — Classificação final
 Utilize if, else if e else para exibir apenas uma das seguintes classificações:
 Condição	Mensagem
