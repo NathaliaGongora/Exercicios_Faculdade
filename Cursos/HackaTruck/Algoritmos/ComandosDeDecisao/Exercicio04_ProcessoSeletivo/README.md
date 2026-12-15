@@ -35,6 +35,7 @@ Atende aos requisitos, tem média menor que 7.0	"""Aprovado para próxima etapa"
 Atende aos requisitos, tem média de 7.0 até menos de 9.0	"""Pré-aprovado"""
 Atende aos requisitos, tem média de pelo menos 9.0 e possui experiência	"""Aprovado com destaque"""
 Atende aos requisitos, tem média de pelo menos 9.0 e não possui experiência	"""Pré-aprovado"""
+
 Parte 5 — Exibição
 Mostre os dados do candidato, a média ponderada calculada e sua classificação final.
 
